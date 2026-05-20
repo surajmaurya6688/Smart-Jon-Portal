@@ -1,0 +1,161 @@
+.my-apps-page { padding: 40px 0 80px; min-height: calc(100vh - 68px); }
+
+.my-apps-header { margin-bottom: 28px; }
+.my-apps-header h1 { font-size: 32px; margin-bottom: 4px; }
+.my-apps-header p { color: var(--text-2); }
+
+.status-filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.status-filter-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 100px;
+  border: 2px solid var(--border);
+  background: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.status-filter-btn:hover { border-color: var(--primary); color: var(--primary); }
+.status-filter-btn.active { border-color: var(--primary); background: var(--primary); color: white; }
+
+.filter-count {
+  background: rgba(0,0,0,0.1);
+  border-radius: 10px;
+  padding: 0 6px;
+  font-size: 11px;
+  min-width: 18px;
+  text-align: center;
+}
+
+.status-filter-btn.active .filter-count { background: rgba(255,255,255,0.25); }
+
+.apps-list { display: flex; flex-direction: column; gap: 14px; }
+
+.app-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 24px;
+}
+
+.app-card-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 2;
+  min-width: 0;
+}
+
+.app-company-logo {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-lg);
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  flex-shrink: 0;
+}
+
+.app-details { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+
+.app-job-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--dark);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.2s;
+}
+
+.app-job-title:hover { color: var(--primary); }
+.app-company-name { font-size: 14px; font-weight: 500; color: var(--text-2); }
+.app-location { font-size: 13px; color: var(--text-3); }
+
+.app-card-middle {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.match-score { display: flex; flex-direction: column; gap: 4px; }
+
+.match-bar {
+  height: 6px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.match-fill {
+  height: 100%;
+  width: var(--pct);
+  background: var(--success);
+  border-radius: 3px;
+  transition: width 0.8s ease;
+}
+
+.match-score span { font-size: 12px; color: var(--text-2); font-weight: 600; }
+
+.interview-info {
+  font-size: 13px;
+  color: var(--text-2);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.interview-link {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.app-card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.app-date { font-size: 12px; color: var(--text-3); }
+
+.apps-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.apps-empty span { font-size: 48px; }
+.apps-empty h3 { font-size: 22px; }
+.apps-empty p { color: var(--text-2); }
+
+@media (max-width: 768px) {
+  .app-card { flex-direction: column; align-items: flex-start; }
+  .app-card-right { flex-direction: row; align-items: center; width: 100%; justify-content: space-between; }
+  .app-card-middle { width: 100%; }
+}

@@ -1,0 +1,165 @@
+.jobs-page { min-height: calc(100vh - 68px); }
+
+.jobs-header {
+  background: var(--dark);
+  padding: 28px 0;
+}
+
+.jobs-search-bar {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: var(--radius-xl);
+  padding: 8px 8px 8px 20px;
+  gap: 0;
+  box-shadow: var(--shadow);
+}
+
+.search-field-inline {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px;
+}
+
+.search-field-inline input {
+  border: none;
+  outline: none;
+  font-size: 15px;
+  width: 100%;
+  background: transparent;
+  color: var(--text);
+}
+
+.search-divider-v {
+  width: 1px;
+  height: 32px;
+  background: var(--border);
+  flex-shrink: 0;
+}
+
+.jobs-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 28px;
+  padding-top: 32px;
+  padding-bottom: 60px;
+  align-items: start;
+}
+
+.filters-sidebar {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 24px;
+  position: sticky;
+  top: 88px;
+}
+
+.filters-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.filters-header h3 { font-size: 16px; }
+
+.clear-btn {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-section {
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.filter-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.filter-section h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--text-2);
+  transition: color 0.2s;
+}
+
+.filter-checkbox:hover { color: var(--primary); }
+
+.filter-checkbox input[type="radio"],
+.filter-checkbox input[type="checkbox"] {
+  accent-color: var(--primary);
+  width: 16px;
+  height: 16px;
+}
+
+.jobs-main { min-width: 0; }
+
+.jobs-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.results-count {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.sort-select {
+  width: auto;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+.jobs-list-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.empty-icon { font-size: 48px; }
+
+.empty-state h3 { font-size: 22px; }
+
+.empty-state p { color: var(--text-2); }
+
+@media (max-width: 1024px) {
+  .jobs-layout { grid-template-columns: 1fr; }
+  .filters-sidebar { position: static; }
+  .jobs-list-grid { grid-template-columns: 1fr; }
+}
